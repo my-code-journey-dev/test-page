@@ -21,3 +21,47 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+------------------------------------------------------------
+Car models (car1.glb - car7.glb)
+All were edited for this page: hidden parts removed, merged by material,
+simplified to three detail levels, number plates added.
+
+car1.glb
+  "2024 Hyundai Elantra (inaccurate)" by Ddiaz Design (https://sketchfab.com/ddiaz-design)
+  CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+  https://sketchfab.com/3d-models/2024-hyundai-elantra-inaccurate-0d680e6dd8e941c4a657c66d8be3a46f
+  Edited version is shared under the same license.
+
+car2.glb
+  "Kia Sportage" by karaman.arman (https://sketchfab.com/karaman.arman)
+  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/kia-sportage-98a84407998a4bc6b4dee912b289f15b
+
+car3.glb
+  "Free Lamborghini Revuelto" by ALIEEEN (https://sketchfab.com/ALIEEEN)
+  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/free-lamborghini-revuelto-cf52245eb68f48daa909c7ad2a8deaa3
+
+car4.glb
+  "Free Bugatti Chiron" by ALIEEEN (https://sketchfab.com/ALIEEEN)
+  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/free-bugatti-chiron-374890e62c5a44e9a739ca638b6e0a18
+
+car5.glb
+  "2020-koenigsegg-jesko" by 007 (https://sketchfab.com/tangwang920)
+  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/2020-koenigsegg-jesko-6b0af5098b95471bb831db55af2bf9f4
+
+car6.glb
+  "Cybertruck" by Onur (https://sketchfab.com/onurpearl)
+  CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+  https://sketchfab.com/3d-models/cybertruck-558ea6c828e64a87ae25ade1531c4180
+  A simple interior and mirrors were added.
+
+car7.glb
+  "tesla_roadster_2020" by MattDoesBlender (https://sketchfab.com/MattDoesBlender)
+  CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+  https://sketchfab.com/3d-models/tesla-roadster-2020-49a584292b2b4f42beb6ab1a59e559cc
+  Side mirrors were added. Edited version is shared under the same license.
+
